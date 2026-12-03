@@ -1,15 +1,6 @@
 #### Publish to docker hub 
 name: Build and deploy All base images
 on:
-  push:
-    branches:
-    - master
-    pull_request:
-      branches: [master] 
-    paths:
-      - '.github/workflows/base.yml'
-      - 'docker/base/Dockerfile.alpine'
-      - 'docker/base/Dockerfile.debian'
   workflow_dispatch:
 
 jobs:

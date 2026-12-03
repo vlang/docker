@@ -1,12 +1,6 @@
 #### Publish to docker hub
 name: Build and deploy Ubuntu builder image
 on:
-  push:
-    branches:
-    - master
-    paths:
-      - '.github/workflows/build_ubuntu.yml'
-      - 'docker/vlang/Dockerfile.ubuntu.build'
   workflow_dispatch:
 
 jobs:
